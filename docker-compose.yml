@@ -1,6 +1,6 @@
 services:
   relay-entry:
-    build: ./relay-entry
+    image: ghcr.io/jonnyhlkw/relay-entry:latest
     ports:
       - "3000:3000"
     environment:
